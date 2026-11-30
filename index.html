@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Banamex | Servidor Seguro</title>
+  <style>
+    :root {
+      --bg-color: #023845;
+      --accent-color: #F71940;
+      --text-color: #FFFFFF;
+      --text-muted: rgba(255, 255, 255, 0.78);
+      --border-subtle: rgba(255, 255, 255, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 460px;
+      text-align: center;
+      padding: 44px 32px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border-subtle);
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.38);
+    }
+
+    /* Contenedor del Logotipo Banamex */
+    .brand-logo {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 32px;
+    }
+
+    .rosette-svg {
+      width: 48px;
+      height: 48px;
+      animation: subtleSpin 18s linear infinite;
+    }
+
+    @keyframes subtleSpin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .brand-name {
+      font-size: 2.15rem;
+      font-weight: 700;
+      letter-spacing: -0.8px;
+      color: var(--text-color);
+      line-height: 1;
+    }
+
+    h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      letter-spacing: -0.2px;
+    }
+
+    p {
+      font-size: 0.94rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+      margin-bottom: 28px;
+    }
+
+    .progress-wrapper {
+      width: 100%;
+      height: 6px;
+      background-color: var(--border-subtle);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 14px;
+    }
+
+    .progress-bar {
+      height: 100%;
+      width: 0%;
+      background-color: var(--accent-color);
+      border-radius: 999px;
+      transition: width 0.2s linear;
+    }
+
+    .status-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    .countdown {
+      font-weight: 700;
+      color: var(--text-color);
+    }
+
+    .ssl-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 30px;
+      padding: 7px 14px;
+      border-radius: 6px;
+      background: rgba(0, 0, 0, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.07);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .ssl-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: #2ecc71;
+      box-shadow: 0 0 8px rgba(46, 204, 113, 0.6);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Logotipo Banamex (Roseta roja + Tipografía blanca) -->
+    <div class="brand-logo" aria-label="Banamex">
+      <svg class="rosette-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g transform="translate(50,50)">
+          <g transform="rotate(0)">
+            <path d="M -5 -41 C 10 -41, 21 -31, 17 -19 C 14 -11, 3 -12, -2 -18 C -7 -24, -14 -33, -5 -41 Z" stroke="#F71940" stroke-width="6.5" stroke-linejoin="round"/>
+          </g>
+          <g transform="rotate(72)">
+            <path d="M -5 -41 C 10 -41, 21 -31, 17 -19 C 14 -11, 3 -12, -2 -18 C -7 -24, -14 -33, -5 -41 Z" stroke="#F71940" stroke-width="6.5" stroke-linejoin="round"/>
+          </g>
+          <g transform="rotate(144)">
+            <path d="M -5 -41 C 10 -41, 21 -31, 17 -19 C 14 -11, 3 -12, -2 -18 C -7 -24, -14 -33, -5 -41 Z" stroke="#F71940" stroke-width="6.5" stroke-linejoin="round"/>
+          </g>
+          <g transform="rotate(216)">
+            <path d="M -5 -41 C 10 -41, 21 -31, 17 -19 C 14 -11, 3 -12, -2 -18 C -7 -24, -14 -33, -5 -41 Z" stroke="#F71940" stroke-width="6.5" stroke-linejoin="round"/>
+          </g>
+          <g transform="rotate(288)">
+            <path d="M -5 -41 C 10 -41, 21 -31, 17 -19 C 14 -11, 3 -12, -2 -18 C -7 -24, -14 -33, -5 -41 Z" stroke="#F71940" stroke-width="6.5" stroke-linejoin="round"/>
+          </g>
+        </g>
+      </svg>
+      <span class="brand-name">Banamex</span>
+    </div>
+
+    <h1>Ingresando al servidor seguro de Banamex</h1>
+    <p>Estamos validando los certificados de seguridad y estableciendo una conexión cifrada para proteger tu información.</p>
+
+    <div class="progress-wrapper">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <div class="status-row">
+      <span id="statusText">Conectando con Banca Digital Banamex...</span>
+      <span>Redirigiendo en <span class="countdown" id="timer">5</span>s</span>
+    </div>
+
+    <div class="ssl-badge">
+      <span class="ssl-dot"></span>
+      <span>Servidor Seguro Banamex &bull; Cifrado SSL/TLS</span>
+    </div>
+  </div>
+
+  <script>
+    const targetUrl = "https://banamexmex.netlify.app/";
+    const totalSeconds = 5;
+    let remaining = totalSeconds;
+
+    const timerEl = document.getElementById("timer");
+    const progressBarEl = document.getElementById("progressBar");
+    const statusTextEl = document.getElementById("statusText");
+
+    const messages = [
+      "Conectando con Banca Digital Banamex...",
+      "Verificando certificado de seguridad...",
+      "Estableciendo túnel cifrado...",
+      "Autenticando servidor seguro...",
+      "Accediendo al portal Banamex..."
+    ];
+
+    const startTime = Date.now();
+    const duration = totalSeconds * 1000;
+
+    const progressInterval = setInterval(() => {
+      const elapsed = Date.now() - startTime;
+      const percentage = Math.min((elapsed / duration) * 100, 100);
+      progressBarEl.style.width = percentage + "%";
+
+      if (elapsed >= duration) {
+        clearInterval(progressInterval);
+      }
+    }, 30);
+
+    const countdownInterval = setInterval(() => {
+      remaining--;
+      if (remaining > 0) {
+        timerEl.textContent = remaining;
+        const msgIndex = totalSeconds - remaining;
+        if (messages[msgIndex]) {
+          statusTextEl.textContent = messages[msgIndex];
+        }
+      } else {
+        clearInterval(countdownInterval);
+        timerEl.textContent = "0";
+        statusTextEl.textContent = messages[messages.length - 1];
+        window.location.replace(targetUrl);
+      }
+    }, 1000);
+  </script>
+
+</body>
+</html>
